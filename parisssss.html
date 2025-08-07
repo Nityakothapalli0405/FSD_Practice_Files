@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Paris Travel Journal - Day 1</title>
+  <style>
+    body {
+      font-family: 'Open Sans', sans-serif;
+      margin: 0;
+      padding: 2rem;
+      color: #2d3436;
+      background: linear-gradient(120deg, #f6d365, #fda085, #fbc2eb, #cfc1f0, #fad0c4);
+      background-attachment: fixed;
+      background-size: cover;
+    }
+
+    .title {
+      text-align: center;
+      margin-top: 10px;
+      margin-bottom: 50px;
+      font-size: 2.5rem;
+      color: #2c3e50;
+      font-family: 'Cinzel', serif;
+      text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+    }
+
+    .timeline {
+      position: relative;
+      max-width: 900px;
+      margin: auto;
+      background: #f7f5ff;
+      padding: 20px 30px;
+      padding-left: 80px;
+      border-radius: 10px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+    }
+
+    .timeline::before {
+      content: '';
+      position: absolute;
+      left: 0;
+      top: 5px;
+      width: 4px;
+      height: 100%;
+      background-color: #dfe6e9;
+      transform: translateX(-80px);
+    }
+
+    .timeline-entry {
+      position: relative;
+      margin-bottom: 6rem; /* Increased spacing between entries */
+      padding-left: 20px;
+    }
+
+    .timeline-entry::before {
+      content: '';
+      position: absolute;
+      left: -175px;
+      top: 10px;
+      width: 30px;
+      height: 30px;
+      background: #74b9ff;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      box-shadow: 0 0 0 2px #b2bec3;
+    }
+
+    h3 {
+      margin: 0 0 5px 0;
+      font-size: 28px;
+      color: #1a3e5a;
+    }
+
+    .date {
+      font-size: 14px;
+      color: #666;
+      margin-left: 10px;
+      font-weight: 600;
+    }
+
+    .top-section {
+      display: flex;
+      gap: 30px;
+      align-items: flex-start;
+      flex-wrap: wrap;
+    }
+
+    .left-section {
+      flex: 1;
+      min-width: 300px;
+    }
+
+    .img-content {
+      width: 100%;
+      height: auto;
+      max-width: 300px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      margin-bottom: 20px;
+    }
+
+    .right-section {
+      flex: 2;
+      min-width: 300px;
+    }
+
+    .map-container {
+      width: 100%;
+      margin-bottom: 20px;
+    }
+
+    .map-title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #1a3e5a;
+      margin-bottom: 8px;
+    }
+
+    .map-container iframe {
+      width: 100%;
+      height: 460px;
+      border: none;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+
+    .quote {
+      font-style: italic;
+      color: #555;
+      margin-bottom: 20px;
+      border-left: 4px solid #a3c9f1;
+      padding-left: 15px;
+    }
+
+    .quote h4 {
+      margin: 0;
+      font-weight: 600;
+      font-style: normal;
+    }
+
+    .quote p {
+      margin: 6px 0 0 0;
+      font-size: 15px;
+    }
+
+    .highlights {
+      margin-top: 10px;
+      position: relative;
+      top: -20px;
+    }
+
+    .highlights h4 {
+      margin-bottom: 8px;
+      color: #1a3e5a;
+    }
+
+    .highlights ul {
+      list-style-type: disc;
+      padding-left: 20px;
+      margin-top: 0;
+      margin-bottom: 20px;
+      color: #444;
+    }
+
+    .gallery {
+      display: flex;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .gallery img {
+      width: 100px;
+      height: 70px;
+      object-fit: cover;
+      border: 2px solid #e0e0e0;
+      border-radius: 6px;
+      box-shadow: 1px 1px 4px rgba(0,0,0,0.1);
+    }
+
+    .fun-fact {
+      background: #fff9db;
+      padding: 15px 18px;
+      border-left: 5px solid #f7c842;
+      border-radius: 6px;
+      color: #5a4d00;
+    }
+
+    @media (max-width: 700px) {
+      .top-section {
+        flex-direction: column;
+        align-items: center;
+      }
+
+      .img-content {
+        max-width: 90vw;
+      }
+
+      .right-section {
+        width: 90vw;
+        margin-top: 20px;
+      }
+    }
+
+    @media print {
+      .page-break {
+        page-break-before: always;
+      }
+    }
+  </style>
+</head>
+
+<body>
+<h1 class="title">My Travel Journal Timeline</h1>
+<div class="timeline">
+  <div class="timeline-entry">
+    <h2>Paris, France <span class="date">23 May 2023</span></h2>
+
+    <div class="top-section">
+      <!-- Left image and highlights -->
+      <div class="left-section">
+        <img src="./Eiffel_Tower.jpg" alt="Eiffel Tower" class="img-content" />
+
+        <div class="highlights">
+          <h4>Day Highlights</h4>
+          <ul>
+            <li>Visited Eiffel Tower</li>
+            <li>Lunch at Café de Flore</li>
+            <li>Evening cruise on the Seine</li>
+          </ul>
+        </div>
+
+        <div class="gallery">
+          <img src="./cafe.jpg" style="height: 200px; width:150px;" alt="Café" />
+          <img src="./boat_ride.jpg"  style="height: 200px; width:150px;" alt="Boat Ride" />
+        </div>
+      </div>
+
+      <!-- Right map and quote -->
+      <div class="right-section">
+        <div class="map-container">
+          <h3 class="map-title">📍 Location Visited</h3>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d10497.008116929283!2d2.2919067!3d48.8588446!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66fda7d0b9935%3A0x56fb6e3e9d7b3f21!2sEiffel%20Tower!5e0!3m2!1sen!2sin!4v1685897081992!5m2!1sen!2sin"
+            allowfullscreen=""
+            loading="lazy"
+            title="Map of Eiffel Tower"
+          ></iframe>
+        </div>
+
+        <div class="quote">
+          <h4>"We’ll always have Paris."</h4>
+          <p>The charm of the city stole my heart. From croissants to the glow of the tower unforgettable!</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="fun-fact">
+      <strong>Did you know?</strong>
+      <p>The Eiffel Tower was meant to be temporary but it stayed because it helped with radio communication!</p>
+    </div>
+  </div>
+  <div class="timeline-entry">
+  <h2>Rome, Italy <span class="date">24 May 2023</span></h2>
+
+  <div class="top-section">
+    <!-- Left: image and highlights -->
+    <div class="left-section">
+      <img src="./fountain.webp" alt="Trevi Fountain" class="img-content" />
+
+      <div class="highlights">
+        <h4>Day Highlights</h4>
+        <ul>
+          <li>Made a wish at the Trevi Fountain</li>
+          <li>Explored quaint Roman streets</li>
+          <li>Had gelato near Piazza Navona</li>
+        </ul>
+      </div>
+
+      <div class="gallery">
+        <img src="./gelato.jpg" style="height: 200px; width:150px;" alt="Gelato" />
+        <img src="./piazza_novana.cms" style="height: 200px; width:150px;" alt="Piazza Navona" />
+      </div>
+    </div>
+
+    <!-- Right: map and quote -->
+    <div class="right-section">
+      <div class="map-container">
+        <h3 class="map-title">📍 Location Visited</h3>
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2993.269038252603!2d12.482328115426684!3d41.90093257922116!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f6051e1b1fdb9%3A0x441a9ef2c28b6d7b!2sTrevi%20Fountain!5e0!3m2!1sen!2sin!4v1685967892014!5m2!1sen!2sin"
+          allowfullscreen=""
+          loading="lazy"
+          title="Map of Trevi Fountain"
+        ></iframe>
+      </div>
+
+      <div class="quote">
+        <h4>"Toss a coin and return to Rome."</h4>
+        <p>The fountain sparkled in the sunlight. It felt magical making a wish with hundreds of people!</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="fun-fact">
+    <strong>Did you know?</strong>
+    <p>Over €3,000 is tossed into the Trevi Fountain every day and it's used to help the needy!</p>
+  </div>
+</div>
+<div class="timeline-entry">
+    <h2>Venice, Italy <span class="date">25 May 2023</span></h2>
+    <div class="top-section">
+      <div class="left-section">
+        <img src="./canal.jpg" alt="Venice Canal" class="img-content" />
+        <div class="highlights">
+          <h4>Day Highlights</h4>
+          <ul>
+            <li>Gondola ride through canals</li>
+            <li>Lunch at Osteria alle Testiere</li>
+            <li>Visited St. Mark’s Basilica</li>
+          </ul>
+        </div>
+        <div class="gallery">
+          <img src="./gondola.jpg" style="height: 200px; width:150px;" alt="Gondola" />
+          <img src="./bascilicia.avif"  style="height: 200px; width:150px;" alt="St. Mark’s Basilica" />
+        </div>
+      </div>
+      <div class="right-section">
+        <div class="map-container">
+          <h3 class="map-title">📍 Location Visited</h3>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12090.799409182746!2d12.3309373!3d45.434345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x477eb1f6d1e11b4f%3A0xa47c7f3e44d9c0c1!2sVenice!5e0!3m2!1sen!2sin!4v1685899000000!5m2!1sen!2sin"
+            allowfullscreen=""
+            loading="lazy"
+            title="Map of Venice"
+          ></iframe>
+        </div>
+        <div class="quote">
+          <h4>"Venice is like eating an entire box of chocolate in one go."</h4>
+          <p>The canals, the food, the history pure magic!</p>
+        </div>
+      </div>
+    </div>
+    <div class="fun-fact">
+      <strong>Did you know?</strong>
+      <p>Venice has over 400 bridges connecting its canals and islands!</p>
+    </div>
+  </div>
+</div>
+
+  
+
+</div>
+
+
+
+
+  <!-- Day 3: Venice -->
+  <!-- <div class="timeline-entry">
+    <h2>Venice, Italy <span class="date">25 May 2023</span></h2>
+    <div class="top-section">
+      <div class="left-section">
+        <img src="./Venice_Canal.jpg" alt="Venice Canal" class="img-content" />
+        <div class="highlights">
+          <h4>Day Highlights</h4>
+          <ul>
+            <li>Gondola ride through canals</li>
+            <li>Lunch at Osteria alle Testiere</li>
+            <li>Visited St. Mark’s Basilica</li>
+          </ul>
+        </div>
+        <div class="gallery">
+          <img src="./gondola.jpg" style="height: 200px; width:150px;" alt="Gondola" />
+          <img src="./basilica.jpg"  style="height: 200px; width:150px;" alt="St. Mark’s Basilica" />
+        </div>
+      </div>
+      <div class="right-section">
+        <div class="map-container">
+          <h3 class="map-title">📍 Location Visited</h3>
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12090.799409182746!2d12.3309373!3d45.434345!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x477eb1f6d1e11b4f%3A0xa47c7f3e44d9c0c1!2sVenice!5e0!3m2!1sen!2sin!4v1685899000000!5m2!1sen!2sin"
+            allowfullscreen=""
+            loading="lazy"
+            title="Map of Venice"
+          ></iframe>
+        </div>
+        <div class="quote">
+          <h4>"Venice is like eating an entire box of chocolate in one go."</h4>
+          <p>The canals, the food, the history — pure magic!</p>
+        </div>
+      </div>
+    </div>
+    <div class="fun-fact">
+      <strong>Did you know?</strong>
+      <p>Venice has over 400 bridges connecting its canals and islands!</p>
+    </div>
+  </div>
+</div> -->
+
+</body>
+</html>

@@ -1,0 +1,43 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100svh;
+}
+
+.grandparent{
+    transform-style: perspective(100px);
+}
+
+.parent{
+    width: 450px;
+    height: 250px;
+    transition: transform 1s linear;
+    transform-style: preserve-3D;
+}
+.parent:hover{
+    transform: rotateY(180deg);
+}
+
+.front{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 450px;
+    height: 250px;
+    background-color:aquamarine;
+    backface-visibility: hidden;
+}
+
+.back{
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 450px;
+    height: 250px;
+    background-color:bisque;
+    transform: rotateY(180deg);
+    backface-visibility: hidden;
+}

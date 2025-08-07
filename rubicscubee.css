@@ -1,0 +1,350 @@
+body{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100svh;
+  background-color: grey;
+  perspective: 1000px;
+}
+.cube{
+    height:300px;
+    width:300px;
+    transform-style: preserve-3d;
+    animation: myanimation 5s infinite linear;
+    position: relative;
+}
+@keyframes myanimation{
+    100%{
+        transform:rotateX(360deg) rotateY(360deg);
+    }
+}
+.cube div{
+    height:200px;
+    width:200px;
+    position:absolute;
+    opacity: 0.7px;
+}
+.left{
+    transform: rotateY(90deg) translateZ(100px);
+    position:relative;
+    background-color: orangered;
+}
+.left div{
+    height:66px;
+    width:66px;
+    border:1px solid rgb(5, 5, 5);
+}
+.face1{
+    position:absolute;
+    top:0px;
+}
+.face2{
+    position:absolute;
+    left:66px;
+    top:0px;
+}
+.face3{
+    position:absolute;
+    right:0px;
+}
+.face4{
+    position:absolute;
+    left:0px;
+    top:66px;
+}
+.face5{
+    position:absolute;
+    top:66px;
+    left:66px;
+}
+.face6{
+    position:absolute;
+    top:66px;
+    right:0px;
+}
+.face7{
+    position:absolute;
+    bottom:0px;
+    left:0px;
+    
+}
+.face8{
+    position:absolute;
+    bottom:0px;
+    right:66px;
+}
+.face9{
+    position:absolute;
+    bottom:0px;
+    right:0px;
+}
+
+.right{
+    transform: rotateY(90deg) translateZ(-100px);
+    background-color:rgb(170, 7, 7);
+}
+.right div{
+    height:66px;
+    width:66px;
+    border:1px solid rgb(9, 9, 9);
+}
+.f1{
+    position:absolute;
+    top:0px;
+}
+.f2{
+    position:absolute;
+    left:66px;
+    top:0px;
+}
+.f3{
+    position:absolute;
+    right:0px;
+}
+.f4{
+    position:absolute;
+    left:0px;
+    top:66px;
+}
+.f5{
+    position:absolute;
+    top:66px;
+    left:66px;
+}
+.f6{
+    position:absolute;
+    top:66px;
+    right:0px;
+}
+.f7{
+    position:absolute;
+    bottom:0px;
+    left:0px;
+    
+}
+.f8{
+    position:absolute;
+    bottom:0px;
+    right:66px;
+}
+.f9{
+    position:absolute;
+    bottom:0px;
+    right:0px;
+}
+
+.top{
+    transform: rotateX(90deg) translateZ(100px);
+    background-color: rgb(241, 241, 82);
+}
+.top div{
+    height:66px;
+    width:66px;
+    border:1px solid rgb(15, 15, 15);
+}
+.A1{
+    position:absolute;
+    top:0px;
+}
+.A2{
+    position:absolute;
+    left:66px;
+    top:0px;
+}
+.A3{
+    position:absolute;
+    right:0px;
+}
+.A4{
+    position:absolute;
+    left:0px;
+    top:66px;
+}
+.A5{
+    position:absolute;
+    top:66px;
+    left:66px;
+}
+.A6{
+    position:absolute;
+    top:66px;
+    right:0px;
+}
+.A7{
+    position:absolute;
+    bottom:0px;
+    left:0px;
+    
+}
+.A8{
+    position:absolute;
+    bottom:0px;
+    right:66px;
+}
+.A9{
+    position:absolute;
+    bottom:0px;
+    right:0px;
+}
+
+.bottom{
+    transform: rotateX(90deg) translateZ(-100px);
+    background-color: green;
+}
+.bottom div{
+    height:66px;
+    width:66px;
+    border:1px solid rgb(11, 11, 11);
+}
+.B1{
+    position:absolute;
+    top:0px;
+}
+.B2{
+    position:absolute;
+    left:66px;
+    top:0px;
+}
+.B3{
+    position:absolute;
+    right:0px;
+}
+.B4{
+    position:absolute;
+    left:0px;
+    top:66px;
+}
+.B5{
+    position:absolute;
+    top:66px;
+    left:66px;
+}
+.B6{
+    position:absolute;
+    top:66px;
+    right:0px;
+}
+.B7{
+    position:absolute;
+    bottom:0px;
+    left:0px;
+    
+}
+.B8{
+    position:absolute;
+    bottom:0px;
+    right:66px;
+}
+.B9{
+    position:absolute;
+    bottom:0px;
+    right:0px;
+}
+
+.front{
+    transform: translateZ(100px);
+    background-color: orange;
+}
+.front div{
+    height:66px;
+    width:66px;
+    border:1px solid rgb(6, 6, 6);
+}
+.C1{
+    position:absolute;
+    top:0px;
+}
+.C2{
+    position:absolute;
+    left:66px;
+    top:0px;
+}
+.C3{
+    position:absolute;
+    right:0px;
+}
+.C4{
+    position:absolute;
+    left:0px;
+    top:66px;
+}
+.C5{
+    position:absolute;
+    top:66px;
+    left:66px;
+}
+.C6{
+    position:absolute;
+    top:66px;
+    right:0px;
+}
+.C7{
+    position:absolute;
+    bottom:0px;
+    left:0px;
+    
+}
+.C8{
+    position:absolute;
+    bottom:0px;
+    right:66px;
+}
+.C9{
+    position:absolute;
+    bottom:0px;
+    right:0px;
+}
+
+.back{
+    transform: translateZ(-100px) ;
+    background-color: white;
+}
+.back div{
+    height:66px;
+    width:66px;
+    border:1px solid rgb(12, 12, 12);
+}
+.D1{
+    position:absolute;
+    top:0px;
+}
+.D2{
+    position:absolute;
+    left:66px;
+    top:0px;
+}
+.D3{
+    position:absolute;
+    right:0px;
+}
+.D4{
+    position:absolute;
+    left:0px;
+    top:66px;
+}
+.D5{
+    position:absolute;
+    top:66px;
+    left:66px;
+}
+.D6{
+    position:absolute;
+    top:66px;
+    right:0px;
+}
+.D7{
+    position:absolute;
+    bottom:0px;
+    left:0px;
+    
+}
+.D8{
+    position:absolute;
+    bottom:0px;
+    right:66px;
+}
+.D9{
+    position:absolute;
+    bottom:0px;
+    right:0px;
+}

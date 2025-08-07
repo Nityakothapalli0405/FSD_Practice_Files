@@ -1,0 +1,40 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height:100svh;
+}
+.demo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width:100px;
+    height:30px;
+    background-color:rgb(12, 12, 12);
+    z-index: 100px;
+    overflow: hidden;
+    border: 1px solid black;
+    border-radius: 3px;
+    color: rgb(242, 239, 239);
+}
+.demo:hover::before{
+    transform: translate(0px,0px) ;
+    width:90px;
+    height:25px;
+    border-radius:8px;
+}
+.demo::before{
+    content:"";
+    position: absolute;
+    width:20px;
+    height: 20px;
+    filter: blur(5px);
+    background-color: grey;
+    border-color: black;
+    backdrop-filter: blur(50px);
+    border-radius: 100%;
+    transform:translate(50px,10px) ;
+    transition: all .5s ease-in-out;
+    z-index: 1;
+    opacity:0.7;
+}

@@ -1,0 +1,41 @@
+.demo{
+    width: 200px;
+    height: 200px;
+    background-color: pink;
+    animation-name: nitsanimation;
+    animation-duration:2s;
+    animation-iteration-count: infinite;
+    position: relative;
+    left:0px;
+
+}
+.demo2{
+    width: 200px;
+    height: 200px;
+    background-color: lightgoldenrodyellow;
+    animation-name: nitsanimation;
+    animation-duration:2s;
+    animation-iteration-count: infinite;
+    position: relative;
+    left:0px;
+    top:60px;
+
+}
+@keyframes nitsanimation{
+    0%{
+       background-color: pink;
+       left:0px;
+    }
+        
+        
+    50%{
+        background-color: black;
+        left:50px;
+    }
+
+    100%{
+        background-color: skyblue;
+        left: 100px;
+    }
+
+}

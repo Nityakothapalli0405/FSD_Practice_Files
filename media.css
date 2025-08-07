@@ -1,0 +1,15 @@
+.demo{
+    display:none;
+    height:200px;
+    width:200px;
+    background-color: blue
+}
+
+@media(min-width:200px) and  (max-width:500px)
+{
+    .demo{
+        display:block;
+        background-color: aqua
+
+    }
+}
